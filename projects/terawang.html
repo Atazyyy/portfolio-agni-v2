@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terawang — Documentation | Agni Miftah Fauzi</title>
+  <meta name="description" content="Terawang: a free money check for Indonesian small-business owners. Revenue drawn as countable banknote-style lines in hand-written WebGL2, bank statements read in the browser, nothing sent to a server. 58 unit tests.">
+  <link rel="canonical" href="https://atazi.xyz/projects/terawang.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23A63A20'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23F5F1E8' text-anchor='middle'%3EA.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#doc">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap head-grid">
+      <a class="wordmark" href="../index.html">Agni Miftah<span class="wm-dot">.</span></a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#index">Index</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a class="status-chip" href="../index.html#contact"><span class="dot" aria-hidden="true"></span>Open to work</a>
+      <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="doc">
+    <article class="doc-hero wrap">
+      <a class="back-link mono" href="../index.html#index">← Back to the index</a>
+      <p class="sec-label mono">Project documentation — Index 05</p>
+      <h1 class="doc-title">Terawang</h1>
+      <p class="doc-sub">A free tool that shows a small-business owner where last month's revenue went. Indonesians check a banknote in three steps: look at it, feel it, hold it up to the light. Terawang does the same to a business.</p>
+      <dl class="doc-meta mono">
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Role</dt><dd>Solo project, built with Claude Code</dd></div>
+        <div><dt>Status</dt><dd>Source public, not hosted yet</dd></div>
+        <div><dt>Stack</dt><dd>React · TypeScript · Vite · WebGL2 · Vitest · Playwright</dd></div>
+        <div><dt>Links</dt><dd><a class="u-link" href="https://github.com/Atazyyy/terawang-web" target="_blank" rel="noopener noreferrer">GitHub ↗</a></dd></div>
+      </dl>
+      <figure class="doc-hero-media">
+        <img src="../assets/img/thumbs/terawang.jpg" alt="Terawang with its UV lamp on: Rp85 million of revenue drawn as glowing lines, Rp6 million left" width="1400" height="781">
+      </figure>
+    </article>
+
+    <div class="wrap doc-grid">
+      <div class="doc-main">
+
+        <section>
+          <h2 class="sec-label mono">The problem it solves</h2>
+          <p>
+            An owner usually knows last month's revenue. What is left of it, and where the rest
+            went, is harder to answer without weeks of bookkeeping. Terawang asks for eleven rough
+            numbers, or one bank-statement file, and draws the answer while they type.
+          </p>
+          <p>
+            Six sample businesses, from a coffee shop to a wholesaler, are already filled in, so
+            the page makes sense before anyone enters a number of their own.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="sec-label mono">One line, one amount</h2>
+          <p>
+            Revenue is drawn as a bundle of fine lines, like the engraving on a banknote. Every
+            line is worth the same round amount, so the drawing can be counted. In the sample
+            coffee shop each line is <strong>Rp500,000</strong>: Rp85 million comes in as
+            <strong>170 lines</strong>, and <strong>12</strong> of them make it to the other side.
+          </p>
+          <figure class="shot" style="margin-top:22px">
+            <img src="../assets/img/shots/terawang/01-dilihat.jpg" alt="Terawang, Dilihat step: revenue splitting into ten branches" width="1600" height="900" loading="lazy">
+            <figcaption>Real screen — look: ten branches leave the bundle, and the lines that carry on are what is left.</figcaption>
+          </figure>
+        </section>
+
+        <section>
+          <h2 class="sec-label mono">What each step answers</h2>
+          <div class="feat-row"><strong>Dilihat (look)</strong><p>Where the month went, branch by branch. Type or drag a number and the lines move with it.</p></div>
+          <div class="feat-row"><strong>The calendar</strong><p>Which days of the month were worked for suppliers, staff, rent, and the bank, and which for the owner.</p></div>
+          <div class="feat-row"><strong>Diraba (feel)</strong><p>What a 1% improvement in price, customers, or costs is worth, and how many customers a price rise can afford to lose.</p></div>
+          <div class="feat-row"><strong>Diterawang (hold to the light)</strong><p>Why there is profit on paper but little cash, and how many days the cash lasts if sales stop tomorrow.</p></div>
+          <div class="feat-row"><strong>Lembar cek (the sheet)</strong><p>One A4 page to print or send over WhatsApp, with the three things to look at first.</p></div>
+          <figure class="shot" style="margin-top:22px">
+            <img src="../assets/img/shots/terawang/02-diraba.jpg" alt="Terawang, Diraba step: the value of a 1% change in each lever" width="1600" height="900" loading="lazy">
+            <figcaption>Real screen — feel: in the sample coffee shop, a 1% higher price is worth more than 1% of anything else.</figcaption>
+          </figure>
+          <figure class="shot" style="margin-top:20px">
+            <img src="../assets/img/shots/terawang/03-diterawang.jpg" alt="Terawang, Diterawang step: profit compared with cash under a UV lamp" width="1600" height="900" loading="lazy">
+            <figcaption>Real screen — hold to the light: Rp20.1 million of profit, Rp6 million of it in cash.</figcaption>
+          </figure>
+        </section>
+
+        <section>
+          <h2 class="sec-label mono">Bank statements, read in the browser</h2>
+          <p>
+            Banks export statements as CSV, XLS, or XLSX, each with its own layout. The importer
+            works out the columns from their contents, adds up every counterparty, and sorts them
+            with keyword rules. Names it cannot place are shown first and left for the owner to
+            decide.
+          </p>
+          <figure class="shot" style="margin-top:22px">
+            <img src="../assets/img/shots/terawang/04-mutasi.jpg" alt="Terawang statement importer with grouped transactions" width="1600" height="900" loading="lazy">
+            <figcaption>Real screen — a made-up statement with 99 transactions. The two names the rules could not place wait at the top.</figcaption>
+          </figure>
+        </section>
+
+        <section>
+          <h2 class="sec-label mono">Engineering notes</h2>
+          <div class="feat-row"><strong>One draw call</strong><p>The lines are drawn in hand-written WebGL2 with instancing, no 3D library. Browsers without WebGL get an SVG version, and visitors who prefer reduced motion get a still one.</p></div>
+          <div class="feat-row"><strong>connect-src 'none'</strong><p>The content security policy forbids the page from sending data anywhere, so the browser enforces the privacy promise.</p></div>
+          <div class="feat-row"><strong>Rules, not AI</strong><p>The findings on the sheet come from fixed rules, so every sentence traces back to a formula.</p></div>
+          <div class="feat-row"><strong>Safe sharing</strong><p>A shared link keeps its numbers after the # sign, which browsers do not send to servers. Opening one never overwrites the visitor's own numbers.</p></div>
+        </section>
+
+        <section>
+          <h2 class="sec-label mono">Testing &amp; known limits</h2>
+          <div class="metric-grid">
+            <div class="metric"><strong>58</strong><span>unit tests for the calculations, the statement importer, and storage</span></div>
+            <div class="metric"><strong>211</strong><span>browser checks: ten screen widths, print, accessibility (WCAG AA), and load time</span></div>
+          </div>
+          <p style="margin-top:18px">
+            Not proven yet: the importer was built from public samples and has not met a real file
+            from every bank, PDF statements are not supported, and the page has only been tested in
+            Chrome. The sample figures are invented to be plausible. They are not industry averages.
+          </p>
+          <figure class="shot" style="margin-top:22px">
+            <img src="../assets/img/shots/terawang/05-lembar.jpg" alt="Terawang, Lembar cek: a one-page A4 summary" width="1600" height="900" loading="lazy">
+            <figcaption>Real screen — the sheet, ready to print or send.</figcaption>
+          </figure>
+        </section>
+
+      </div>
+
+      <aside class="doc-side">
+        <div class="side-card">
+          <h3>At a glance</h3>
+          <ul>
+            <li>Eleven inputs, one drawing</li>
+            <li>Six sample businesses</li>
+            <li>CSV, XLS, and XLSX import</li>
+            <li>No account, server, or tracker</li>
+            <li>58 unit tests, 211 browser checks</li>
+            <li>Interface in Bahasa Indonesia</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>Stack</h3>
+          <ul>
+            <li>React 19 · TypeScript · Vite</li>
+            <li>WebGL2 — line renderer</li>
+            <li>SheetJS — Excel files, on demand</li>
+            <li>Vitest — unit tests</li>
+            <li>Playwright · axe — browser checks</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>Links</h3>
+          <ul>
+            <li><a class="u-link" href="https://github.com/Atazyyy/terawang-web" target="_blank" rel="noopener noreferrer">Source &amp; README ↗</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <div class="wrap doc-end">
+      <h2>Questions about this build?</h2>
+      <a class="back-link mono" href="../index.html#contact">Get in touch →</a>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid mono">
+      <span>© 2026 Agni Miftah Fauzi</span>
+      <span class="hide-sm">Set in Fraunces, Archivo &amp; JetBrains Mono — hand-coded, no template.</span>
+      <span>Bandung — <span id="clock">··:··</span> WIB</span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
